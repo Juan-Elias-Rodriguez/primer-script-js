@@ -54,5 +54,5 @@ Los bugs 4 a 7 se deben a que todavía no se validan los datos ingresados. Se va
 
 ---
 
-Autor: **Juan Elías Rodríguez**, QA Tester Manual en formación.
+Autor: **Juan Elías Rodríguez**, QA Tester Manual certificado · Aprendiendo JavaScript rumbo a QA Automation.
 [LinkedIn](https://www.linkedin.com/in/juan-elias-rodriguez-in)
